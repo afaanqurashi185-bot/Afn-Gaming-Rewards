@@ -1,0 +1,8 @@
+{
+  "name": "Afn Gaming Rewards",
+  "description": "A modern giveaway management app for YouTube creators with Roblox integration, admin controls, and live chat features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
